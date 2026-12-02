@@ -256,7 +256,10 @@
   "news:SOL:tazI5Vk1JWTc2dHBHX1Fuc2xrQTFQSWI1cUtFdE5OZzBEWlc4STNOOA?oc=5": "2026-12-02",
   "news:SUI:FJoVlBLR0w4TWtBVlpHZ3lVS0E3c3BYWmp6dW94TU9GMThoem9MMktm?oc=5": "2026-12-02",
   "news:UNI:anNtNVJzZFN3R2FHNmNkaGRWTl80OXFmd0hwME9CWUZkYndvU29EWi0?oc=5": "2026-12-02",
-  "news:UNI:Tm1nWFZDRWM5VklQLVFydGtNZmI5c1gzLVBSenYxTzBiQTk1ZVo4dGY?oc=5": "2026-12-02"
+  "news:UNI:Tm1nWFZDRWM5VklQLVFydGtNZmI5c1gzLVBSenYxTzBiQTk1ZVo4dGY?oc=5": "2026-12-02",
+  "end:UNI:drop2d:2026-11-14": "2026-12-02",
+  "news:XLM:GM2ek1KSE1yLUhTMWVvZWZjY3pMSGt0eEJiX0lOVUJmNUJMNHM5anUy?oc=5": "2026-12-02",
+  "news:NEAR:LeVhWQU1SN1c5UExoRVp1dTVFMm1hN05XZ3RBVWxOQ0U2WEhJR1FQUQ?oc=5": "2026-12-02"
  },
  "init": 1,
  "open": {
@@ -277,12 +280,6 @@
    "en": 0.705795,
    "g": "A",
    "n": "Polkadot"
-  },
-  "UNI:drop2d": {
-   "sd": "2026-11-14",
-   "en": 4.88474,
-   "g": "A",
-   "n": "Uniswap"
   }
  }
 }
