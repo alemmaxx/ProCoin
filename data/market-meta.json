@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-02T21:35+00:00",
- "asof": "2026-12-01",
+ "generated": "2026-12-03T02:19+00:00",
+ "asof": "2026-12-02",
  "provider": "yfinance",
  "currency": "USD",
  "rawLast": "2026-12-01",
- "hourFill": 0,
+ "hourFill": 21,
  "count": 21,
  "priced": 21,
  "bt": {
@@ -43,23 +43,23 @@
   },
   "os": {
    "name": "Lantunan lebih jualan",
-   "n": 390,
+   "n": 386,
    "p": 33,
    "md": 7,
    "d25": 3,
    "d75": 12,
-   "ev": -0.93
+   "ev": -0.88
   },
   "drop2d": {
    "name": "Jatuh mendadak (lantunan selepas jualan panik)",
-   "n": 284,
-   "w": 194,
+   "n": 286,
+   "w": 195,
    "p": 68,
-   "md": 8.0,
+   "md": 8,
    "d25": 5,
    "d75": 12,
-   "ev": 2.58,
-   "aw": 9.74,
+   "ev": 2.55,
+   "aw": 9.7,
    "cf": "tinggi",
    "grade": "A",
    "rule": "Masuk bila coin jatuh lebih 15% dalam 2 hari (jualan panik). Keluar bila harga tutup atas EMA10, atau selepas 20 hari. Cut loss 3\u00d7 ATR.",
@@ -68,13 +68,13 @@
   },
   "ema2050": {
    "name": "Trend: EMA20 lintas atas EMA50 (atas EMA200)",
-   "n": 139,
+   "n": 140,
    "w": 53,
    "p": 38,
    "md": 88,
    "d25": 68,
    "d75": 128,
-   "ev": 12.93,
+   "ev": 12.74,
    "aw": 54.14,
    "cf": "tinggi",
    "grade": "B",
@@ -88,10 +88,10 @@
   "ema2050": "B"
  },
  "klci": {
-  "d": "2026-12-01",
-  "c": 59621.58,
-  "ch": 0.14,
-  "m1": -23.8,
+  "d": "2026-12-02",
+  "c": 58857.66,
+  "ch": -1.28,
+  "m1": -23.24,
   "up": 0
  }
 }
