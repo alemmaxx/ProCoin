@@ -272,15 +272,108 @@
   "news:ADA:tUzNJTzRCVGtXUnRVUjBwekhLcXFhWTl0dVlfNXNpOEtzMmRJMHZqUQ?oc=5": "2026-12-04",
   "news:NEAR:LX1d4VEQ2NXoteERIeXdZVTZtb1VqSHRBSnlMTy0zWDFWWWlQYzBSag?oc=5": "2026-12-04",
   "news:SHIB:TVGNNZXVDQWR4UnZCN25URmV1MnZ2eVR0WlpVM19CWHU1WGtjUlhqQQ?oc=5": "2026-12-04",
-  "news:SUI:S2xMdzJ3b2tXajZYeUpLRlRVMG5nQy1IOTBDbTl2QVNELVVPNERwRFc?oc=5": "2026-12-05"
+  "news:SUI:S2xMdzJ3b2tXajZYeUpLRlRVMG5nQy1IOTBDbTl2QVNELVVPNERwRFc?oc=5": "2026-12-05",
+  "sig:BTC:drop2d:2026-12-04": "2026-12-05",
+  "sig:XRP:drop2d:2026-12-04": "2026-12-05",
+  "sig:BNB:drop2d:2026-12-04": "2026-12-05",
+  "sig:SOL:drop2d:2026-12-04": "2026-12-05",
+  "sig:DOGE:drop2d:2026-12-04": "2026-12-05",
+  "sig:ADA:drop2d:2026-12-04": "2026-12-05",
+  "sig:BCH:drop2d:2026-12-04": "2026-12-05",
+  "sig:LTC:drop2d:2026-12-04": "2026-12-05",
+  "sig:SUI:drop2d:2026-12-04": "2026-12-05",
+  "sig:DOT:drop2d:2026-12-04": "2026-12-05",
+  "sig:UNI:drop2d:2026-12-04": "2026-12-05",
+  "sig:AAVE:drop2d:2026-12-04": "2026-12-05",
+  "sig:ETC:drop2d:2026-12-04": "2026-12-05",
+  "sig:SHIB:drop2d:2026-12-04": "2026-12-05",
+  "end:AVAX:drop2d:2026-11-14": "2026-12-05"
  },
  "init": 1,
  "open": {
-  "AVAX:drop2d": {
-   "sd": "2026-11-14",
-   "en": 7.09121,
+  "BTC:drop2d": {
+   "sd": "2026-12-04",
+   "en": 45358.29,
    "g": "A",
-   "n": "Avalanche"
+   "n": "Bitcoin"
+  },
+  "XRP:drop2d": {
+   "sd": "2026-12-04",
+   "en": 0.734202,
+   "g": "A",
+   "n": "XRP"
+  },
+  "BNB:drop2d": {
+   "sd": "2026-12-04",
+   "en": 428.864,
+   "g": "A",
+   "n": "BNB"
+  },
+  "SOL:drop2d": {
+   "sd": "2026-12-04",
+   "en": 57.5825,
+   "g": "A",
+   "n": "Solana"
+  },
+  "DOGE:drop2d": {
+   "sd": "2026-12-04",
+   "en": 0.046851,
+   "g": "A",
+   "n": "Dogecoin"
+  },
+  "ADA:drop2d": {
+   "sd": "2026-12-04",
+   "en": 0.120952,
+   "g": "A",
+   "n": "Cardano"
+  },
+  "BCH:drop2d": {
+   "sd": "2026-12-04",
+   "en": 172.258,
+   "g": "A",
+   "n": "Bitcoin Cash"
+  },
+  "LTC:drop2d": {
+   "sd": "2026-12-04",
+   "en": 33.5915,
+   "g": "A",
+   "n": "Litecoin"
+  },
+  "SUI:drop2d": {
+   "sd": "2026-12-04",
+   "en": 0.554302,
+   "g": "A",
+   "n": "Sui"
+  },
+  "DOT:drop2d": {
+   "sd": "2026-12-04",
+   "en": 0.50667,
+   "g": "A",
+   "n": "Polkadot"
+  },
+  "UNI:drop2d": {
+   "sd": "2026-12-04",
+   "en": 3.71525,
+   "g": "A",
+   "n": "Uniswap"
+  },
+  "AAVE:drop2d": {
+   "sd": "2026-12-04",
+   "en": 77.2106,
+   "g": "A",
+   "n": "Aave"
+  },
+  "ETC:drop2d": {
+   "sd": "2026-12-04",
+   "en": 4.43539,
+   "g": "A",
+   "n": "Ethereum Classic"
+  },
+  "SHIB:drop2d": {
+   "sd": "2026-12-04",
+   "en": 3e-06,
+   "g": "A",
+   "n": "Shiba Inu"
   }
  }
 }
