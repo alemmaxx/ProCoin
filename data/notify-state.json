@@ -287,7 +287,9 @@
   "sig:AAVE:drop2d:2026-12-04": "2026-12-05",
   "sig:ETC:drop2d:2026-12-04": "2026-12-05",
   "sig:SHIB:drop2d:2026-12-04": "2026-12-05",
-  "end:AVAX:drop2d:2026-11-14": "2026-12-05"
+  "end:AVAX:drop2d:2026-11-14": "2026-12-05",
+  "news:BCH:3dUhFYnVLc3Fnd28zVnNfNXcyV2lROEpBcTNRUU5XaDhEc1BIZXFHdw?oc=5": "2026-12-05",
+  "news:SUI:jcGdoalhnUUkxOWVUNU9NaHVEd2MyRFVYSWZJRzd0ZDBRYTNGWXFPQQ?oc=5": "2026-12-05"
  },
  "init": 1,
  "open": {
