@@ -292,7 +292,9 @@
   "news:SUI:jcGdoalhnUUkxOWVUNU9NaHVEd2MyRFVYSWZJRzd0ZDBRYTNGWXFPQQ?oc=5": "2026-12-05",
   "sig:ETH:drop2d:2026-12-05": "2026-12-06",
   "sig:LINK:drop2d:2026-12-05": "2026-12-06",
-  "sig:NEAR:drop2d:2026-12-05": "2026-12-06"
+  "sig:NEAR:drop2d:2026-12-05": "2026-12-06",
+  "news:LINK:oOTMxVWhZZGV4dDZUTW5qdGx3SUVqTVdrTUk2YVVxNUlkZ0xkRXdJOA?oc=5": "2026-12-06",
+  "news:NEAR:6azh1OXlGbWJSb0lsT3VxSlVydFBOMXpqVUtJVjV2dUZQTVJtRU9XQQ?oc=5": "2026-12-06"
  },
  "init": 1,
  "open": {
