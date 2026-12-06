@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T11:58+00:00",
- "asof": "2026-12-04",
+ "generated": "2026-12-06T07:34+00:00",
+ "asof": "2026-12-05",
  "provider": "yfinance",
  "currency": "USD",
- "rawLast": "2026-12-04",
+ "rawLast": "2026-12-05",
  "hourFill": 0,
  "count": 21,
  "priced": 21,
@@ -16,21 +16,21 @@
  "setups": {
   "pb": {
    "name": "Koreksi dalam trend menaik",
-   "n": 56,
-   "p": 38,
+   "n": 57,
+   "p": 37,
    "md": 4,
    "d25": 4,
    "d75": 7,
-   "ev": -0.87
+   "ev": -1.12
   },
   "gc": {
    "name": "Golden cross",
-   "n": 93,
+   "n": 92,
    "p": 38,
    "md": 4,
    "d25": 2,
    "d75": 7,
-   "ev": -0.17
+   "ev": -0.1
   },
   "mc": {
    "name": "Momentum MACD",
@@ -43,12 +43,12 @@
   },
   "os": {
    "name": "Lantunan lebih jualan",
-   "n": 395,
+   "n": 399,
    "p": 32,
    "md": 7.0,
    "d25": 3,
    "d75": 12,
-   "ev": -1.17
+   "ev": -1.26
   },
   "drop2d": {
    "name": "Jatuh mendadak (lantunan selepas jualan panik)",
@@ -88,10 +88,10 @@
   "ema2050": "B"
  },
  "klci": {
-  "d": "2026-12-04",
-  "c": 45358.29,
-  "ch": -14.03,
-  "m1": -43.59,
+  "d": "2026-12-05",
+  "c": 43018.34,
+  "ch": -5.16,
+  "m1": -43.35,
   "up": -1
  }
 }
