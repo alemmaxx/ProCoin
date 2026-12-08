@@ -312,7 +312,12 @@
   "news:LINK:ams1SVFWZjd6QVJnRlBMbzZ0dWpNbXk4R3hpalZBT2NOOW5uMVVjUlE?oc=5": "2026-12-08",
   "news:BCH:nd4Q2hHNEx6MzhONXN3VVAzbVdKeGcyWnJNOElDUUFSMzJJMUZ4LUhR?oc=5": "2026-12-08",
   "news:XLM:JY2hnNnVVSEVUU3RNRmhoMmN2bnB2azQ2N2o5UmdibjJHTkJRV0lkdw?oc=5": "2026-12-08",
-  "news:NEAR:a2FQWXM4a3dCQU9kR0w4ZDhKeWhwbS0tLUZWX3NpNG0zdDh5WkRYbGc?oc=5": "2026-12-08"
+  "news:NEAR:a2FQWXM4a3dCQU9kR0w4ZDhKeWhwbS0tLUZWX3NpNG0zdDh5WkRYbGc?oc=5": "2026-12-08",
+  "end:ETH:drop2d:2026-12-05": "2026-12-08",
+  "news:LINK:1dyX1VLbnhkcXZNT1lVU19oYXUyX3p6dW9HankzWTBqVFZuS3hVQThZ?oc=5": "2026-12-08",
+  "news:NEAR:cW0wREtSd2JxendNWE9pdnNWak9vMURENXZfRVEwVEgzdmNtZkJuc1k?oc=5": "2026-12-08",
+  "news:AAVE:d3BLcHlvdXZ5cGp1SzhZVkd2cmtpRlRZSG45amd4MFoyVDVwNTVvOEk?oc=5": "2026-12-08",
+  "news:AAVE:oOTMxVWhZZGV4dDZUTW5qdGx3SUVqTVdrTUk2YVVxNUlkZ0xkRXdJOA?oc=5": "2026-12-08"
  },
  "init": 1,
  "open": {
@@ -321,12 +326,6 @@
    "en": 45358.29,
    "g": "A",
    "n": "Bitcoin"
-  },
-  "ETH:drop2d": {
-   "sd": "2026-12-05",
-   "en": 1327.89,
-   "g": "A",
-   "n": "Ethereum"
   },
   "XRP:drop2d": {
    "sd": "2026-12-04",
