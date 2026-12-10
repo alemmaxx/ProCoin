@@ -328,7 +328,11 @@
   "news:SOL:ySUdwNmdNdDFHaFdtN0YxQWFjZF96VEVELVpic1lkRm01ak0zQV8wVw?oc=5": "2026-12-10",
   "news:DOT:kWjl0dTczc1dWVkNKcUVGWjh1NmlVVHNrS1FfQ25NQWJyYkFkV2YwZw?oc=5": "2026-12-10",
   "news:DOT:4a1h0WEV1eWRuajZ0U2RmRUNrLW5oNTJiYVVLRmRDMTk5NHVsZEIxdw?oc=5": "2026-12-10",
-  "news:NEAR:VVhTWNkTlpUUi1qM0YxQ3pWNUNZR3dWNm5EbXR3SDRrNVZBYnZQeGh3?oc=5": "2026-12-10"
+  "news:NEAR:VVhTWNkTlpUUi1qM0YxQ3pWNUNZR3dWNm5EbXR3SDRrNVZBYnZQeGh3?oc=5": "2026-12-10",
+  "end:AAVE:drop2d:2026-12-04": "2026-12-10",
+  "news:DOT:SnVWdHlSSl9fbjFnRFRILUE2N01KUTYtOFNwaWJuSWZ6Rm5FdlYtV1Q?oc=5": "2026-12-10",
+  "news:DOT:jRDhvLXQ3QmJldGhMbWZ3TEJwQWpSdExaRlFTeUxpMlRieS1NVVpEQQ?oc=5": "2026-12-10",
+  "news:AAVE:UXFBM1FnaHI5ZUFpRm9pWldKTnpCeG9mT2ltUm9uMWhkVUpJd0xiT1E?oc=5": "2026-12-10"
  },
  "init": 1,
  "open": {
@@ -415,12 +419,6 @@
    "en": 2.81878,
    "g": "A",
    "n": "NEAR Protocol"
-  },
-  "AAVE:drop2d": {
-   "sd": "2026-12-04",
-   "en": 77.2106,
-   "g": "A",
-   "n": "Aave"
   },
   "ETC:drop2d": {
    "sd": "2026-12-04",
