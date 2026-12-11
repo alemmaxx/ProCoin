@@ -333,7 +333,9 @@
   "news:DOT:SnVWdHlSSl9fbjFnRFRILUE2N01KUTYtOFNwaWJuSWZ6Rm5FdlYtV1Q?oc=5": "2026-12-10",
   "news:DOT:jRDhvLXQ3QmJldGhMbWZ3TEJwQWpSdExaRlFTeUxpMlRieS1NVVpEQQ?oc=5": "2026-12-10",
   "news:AAVE:UXFBM1FnaHI5ZUFpRm9pWldKTnpCeG9mT2ltUm9uMWhkVUpJd0xiT1E?oc=5": "2026-12-10",
-  "news:TRX:TS0dGcEtQVlo3NzJvNmpjdWxqNlZ3RGZxWVJVVHNMWlE1Vm1UU0ZvQQ?oc=5": "2026-12-10"
+  "news:TRX:TS0dGcEtQVlo3NzJvNmpjdWxqNlZ3RGZxWVJVVHNMWlE1Vm1UU0ZvQQ?oc=5": "2026-12-10",
+  "news:DOT:Q1RlVGF5VXhWblFYMVRwRjV4Um1oeXc2cVlqTm5HMWp6Q3VqdkFoX1E?oc=5": "2026-12-11",
+  "news:NEAR:ThKZTlzYTdHNnJwV2VhMmNQWGJiYkNkbGRDLTBPU284QXZjZUxpbERV?oc=5": "2026-12-11"
  },
  "init": 1,
  "open": {
@@ -342,12 +344,6 @@
    "en": 45358.29,
    "g": "A",
    "n": "Bitcoin"
-  },
-  "ETH:drop2d": {
-   "sd": "2026-12-05",
-   "en": 1327.89,
-   "g": "A",
-   "n": "Ethereum"
   },
   "XRP:drop2d": {
    "sd": "2026-12-04",

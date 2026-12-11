@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T18:16+00:00",
- "asof": "2026-12-09",
+ "generated": "2026-12-11T15:07+00:00",
+ "asof": "2026-12-10",
  "provider": "yfinance",
  "currency": "USD",
- "rawLast": "2026-12-09",
+ "rawLast": "2026-12-10",
  "hourFill": 0,
  "count": 21,
  "priced": 21,
@@ -30,7 +30,7 @@
    "md": 4,
    "d25": 2,
    "d75": 7,
-   "ev": -0.11
+   "ev": -0.1
   },
   "mc": {
    "name": "Momentum MACD",
@@ -43,23 +43,23 @@
   },
   "os": {
    "name": "Lantunan lebih jualan",
-   "n": 395,
+   "n": 397,
    "p": 32,
    "md": 7.0,
    "d25": 3,
    "d75": 13,
-   "ev": -1.14
+   "ev": -1.16
   },
   "drop2d": {
    "name": "Jatuh mendadak (lantunan selepas jualan panik)",
-   "n": 288,
-   "w": 196,
+   "n": 289,
+   "w": 197,
    "p": 68,
-   "md": 8.0,
+   "md": 8,
    "d25": 5,
    "d75": 12,
-   "ev": 2.5,
-   "aw": 9.72,
+   "ev": 2.53,
+   "aw": 9.74,
    "cf": "tinggi",
    "grade": "A",
    "rule": "Masuk bila coin jatuh lebih 15% dalam 2 hari (jualan panik). Keluar bila harga tutup atas EMA10, atau selepas 20 hari. Cut loss 3\u00d7 ATR.",
@@ -88,10 +88,10 @@
   "ema2050": "B"
  },
  "klci": {
-  "d": "2026-12-09",
-  "c": 50420.13,
-  "ch": 6.6,
-  "m1": -32.97,
+  "d": "2026-12-10",
+  "c": 46876.63,
+  "ch": -7.03,
+  "m1": -36.41,
   "up": -1
  }
 }
