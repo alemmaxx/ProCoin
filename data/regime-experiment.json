@@ -1,31 +1,31 @@
 {
- "asof": "2026-12-05",
+ "asof": "2026-12-11",
  "note": "avg = purata pulangan setiap dagangan (%) selepas kos",
  "results": {
   "semua": {
    "naik": {
-    "n": 116,
-    "w": 40,
-    "l": 76,
+    "n": 119,
+    "w": 41,
+    "l": 78,
     "to": 0,
     "win": 34.5,
-    "pnl": -26.71,
+    "pnl": -27.33,
     "avg": -1.15,
-    "days": 4.1,
+    "days": 4.2,
     "best": 19.92,
     "worst": -14.78
    },
    "datar": {
-    "n": 103,
-    "w": 33,
-    "l": 66,
-    "to": 4,
-    "win": 32.0,
-    "pnl": -15.89,
-    "avg": -0.77,
-    "days": 7.5,
+    "n": 105,
+    "w": 32,
+    "l": 68,
+    "to": 5,
+    "win": 30.5,
+    "pnl": -27.13,
+    "avg": -1.29,
+    "days": 8.0,
     "best": 31.25,
-    "worst": -16.63
+    "worst": -17.97
    },
    "turun": {
     "n": 19,
